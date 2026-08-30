@@ -1,0 +1,1 @@
+# Respuesta-Activa-en-Wazuh-Mitigaci-n-Automatizada-de-Amenazas-en-Windows
